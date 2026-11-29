@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-28T13:57:04.061Z",
+  "exportedAt": "2026-11-29T13:59:00.244Z",
   "totalWorkouts": 30,
   "totalBodyStats": 72,
   "totalExercises": 21,
@@ -25911,6 +25911,20 @@
         "flags": null,
         "notes": "Friday lunch (menu kcal), half of each: chicken milanese 1470 → 735 (est 45/30/48); fries WITHOUT truffle/parmesan and aioli (menu 800 incl. toppings → plain ~480) → ~240 (est 4/30/12); gem lettuce salad 540 → 270 (est 7/12/22). · dinner (home): steak ~150 g cooked (est 375/40/0/23) + white rice ~1.5 cups (est 360/7/78/1); no stew",
         "createdAt": "2026-11-27T14:04:12.038Z"
+      },
+      {
+        "id": "cmx1ja4hs0000ao84x0qen6pk",
+        "day": "2026-11-28T00:00:00.000Z",
+        "proteinG": 42,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 800,
+        "carbsG": 72,
+        "fatG": 38,
+        "flags": null,
+        "notes": "Saturday dinner (restaurant, est from photos): half lamb shank with spiced rice, pine nuts & sauce (whole est ~1,200 → ~600/38/55/28); starters ~1 stuffed vine leaf + a little stuffed aubergine/moutabal (~200/4/17/10). Message cut off after \"rice with\" — other Saturday meals not reported.",
+        "createdAt": "2026-11-29T07:44:38.464Z"
       }
     ]
   }
