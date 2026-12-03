@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T23:32:00.785Z",
+  "exportedAt": "2026-12-03T04:40:32.933Z",
   "totalWorkouts": 30,
   "totalBodyStats": 73,
   "totalExercises": 21,
@@ -26680,6 +26680,34 @@
         "flags": null,
         "notes": "breakfast: bab turkey club (turkey, egg, cheese, lettuce, tomato, special sauce), menu 543 kcal; macros est",
         "createdAt": "2026-11-30T12:03:31.504Z"
+      },
+      {
+        "id": "cmx5qwsp00000gcx1bz2jv0k8",
+        "day": "2026-12-01T00:00:00.000Z",
+        "proteinG": 107,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1155,
+        "carbsG": 57,
+        "fatG": 53,
+        "flags": null,
+        "notes": "Lunch: chicken tawook wrap with coleslaw, pickles, garlic sauce (app 1,607 looks wrong; est ~600/35/55/25) + grilled chicken breast, no rice, no sauce (~210/38/2/5). Dinner: awsal mix 3/4 of one-person portion, menu 460 → ~345/34/0/23. Dose day (first from new pen).",
+        "createdAt": "2026-12-02T06:29:18.277Z"
+      },
+      {
+        "id": "cmx5qimes0000k6b8l88rtzwq",
+        "day": "2026-12-02T00:00:00.000Z",
+        "proteinG": 27,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 510,
+        "carbsG": 40,
+        "fatG": 27,
+        "flags": null,
+        "notes": "breakfast (home, ~6:15): egg bun — 2 eggs, 2 slices cheese, wholewheat bun, a little olive oil (est ~510/27/40/27).",
+        "createdAt": "2026-12-02T06:18:16.949Z"
       }
     ]
   }
