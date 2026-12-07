@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-06T14:12:59.546Z",
+  "exportedAt": "2026-12-07T16:43:00.669Z",
   "totalWorkouts": 30,
   "totalBodyStats": 73,
   "totalExercises": 21,
@@ -26932,6 +26932,20 @@
         "flags": null,
         "notes": "Breakfast (Kebdah w Lahmah): chicken mugalgal sandwich with cream cheese (~375/20/39/16) + shakshuka sandwich with cream cheese (~315/10/35/14); liver sandwich ordered but not eaten. Lunch: salmon (~200 g cooked, est 410/44/0/25) + white rice (~1 cup, est 240/5/52/1); portions assumed like 1 Nov.",
         "createdAt": "2026-12-03T18:46:08.251Z"
+      },
+      {
+        "id": "cmxbyj15w0000ec6vivnpm6w0",
+        "day": "2026-12-06T00:00:00.000Z",
+        "proteinG": 87,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1620,
+        "carbsG": 165,
+        "fatG": 65,
+        "flags": null,
+        "notes": "New meal subscription #10250 (different provider). Breakfast: chicken sandwich on soft baguette (cheddar, mayo), menu 760 (est 42/70/33). Lunch: chicken fettuccine, menu 860 (est 45/95/32). Dinner: tomato kofta with vermicelli rice — kcal not yet sent.",
+        "createdAt": "2026-12-06T14:49:10.049Z"
       }
     ]
   }
