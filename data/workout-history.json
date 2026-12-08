@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T16:43:00.669Z",
+  "exportedAt": "2026-12-08T16:18:10.489Z",
   "totalWorkouts": 30,
   "totalBodyStats": 73,
   "totalExercises": 21,
@@ -26946,6 +26946,20 @@
         "flags": null,
         "notes": "New meal subscription #10250 (different provider). Breakfast: chicken sandwich on soft baguette (cheddar, mayo), menu 760 (est 42/70/33). Lunch: chicken fettuccine, menu 860 (est 45/95/32). Dinner: tomato kofta with vermicelli rice — kcal not yet sent.",
         "createdAt": "2026-12-06T14:49:10.049Z"
+      },
+      {
+        "id": "cmxed15dn00005jpvatdwunf6",
+        "day": "2026-12-08T00:00:00.000Z",
+        "proteinG": 24,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 550,
+        "carbsG": 50,
+        "fatG": 28,
+        "flags": null,
+        "notes": "breakfast (Cuisel subscription): shakshouka, plated ~2–3 eggs with tomato/peppers and ~1 tbsp oil/butter (~350/17/10/27) + 1 brown Arabic bread (~200/7/40/1). Label says 910 kcal; logged ~550 from portion.",
+        "createdAt": "2026-12-08T07:10:42.299Z"
       }
     ]
   }
