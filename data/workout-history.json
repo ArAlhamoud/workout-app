@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-11T21:44:44.992Z",
+  "exportedAt": "2026-12-12T20:27:54.302Z",
   "totalWorkouts": 30,
   "totalBodyStats": 74,
   "totalExercises": 21,
@@ -27426,6 +27426,76 @@
         "flags": null,
         "notes": "Breakfast (Cuisel): shakshouka ~2–3 eggs + 1 brown Arabic bread ~550/24/50/28 (label 910, too high for portion). Lunch: chicken molokhia with vermicelli rice, label 800 (est 42/105/22, plausible). Snack: big chocolate muffin-style cupcake — label 198 too low for its size; est ~400/5/50/18. Penne lun · dinner: shish tawook (~220 g, est 350/55/5/12) with fries (~150 g, est 400/5/50/20); sauce not reported. Diet break started (2 weeks near maintenance).",
         "createdAt": "2026-12-08T07:10:42.299Z"
+      },
+      {
+        "id": "cmxjkwfo50000ilgqt4lb0ljb",
+        "day": "2026-12-13T00:00:00.000Z",
+        "proteinG": 73,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1048,
+        "carbsG": 90,
+        "fatG": 44,
+        "flags": null,
+        "notes": "SALUD delivery, ONE lunch/dinner eaten (owner): turkey club 382/35/20/18, black pepper beef 573/36/51/25 (assumed kept; potato beef stew 580 not eaten), fruit 93/2/19/1. Other meal to be reported.",
+        "createdAt": "2026-12-11T22:49:50.163Z"
+      },
+      {
+        "id": "cmxjkwfp80001ilgqpqkridil",
+        "day": "2026-12-14T00:00:00.000Z",
+        "proteinG": 68,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1162,
+        "carbsG": 110,
+        "fatG": 50,
+        "flags": null,
+        "notes": "SALUD delivery, ONE lunch/dinner eaten (owner): Spanish omelette 307/17/26/15, chicken piazzola penne 557/41/60/17 (assumed kept; broccoli beef meatballs 552 not eaten), chocolate chip muffin 298/10/24/18. Other meal to be reported.",
+        "createdAt": "2026-12-11T22:49:50.205Z"
+      },
+      {
+        "id": "cmxjkwfpd0002ilgqvnfozj9n",
+        "day": "2026-12-15T00:00:00.000Z",
+        "proteinG": 64,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1089,
+        "carbsG": 125,
+        "fatG": 37,
+        "flags": null,
+        "notes": "SALUD delivery, ONE lunch/dinner eaten (owner): turkey cheese croissant 366/18/42/14, chicken mandhi 504/37/62/12 (assumed kept; pea & carrot stew 649 not eaten), broccoli feta soup 219/9/21/11. Dose day. Other meal to be reported.",
+        "createdAt": "2026-12-11T22:49:50.210Z"
+      },
+      {
+        "id": "cmxjkwfpi0003ilgq9ii78l8h",
+        "day": "2026-12-16T00:00:00.000Z",
+        "proteinG": 58,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1181,
+        "carbsG": 145,
+        "fatG": 41,
+        "flags": null,
+        "notes": "SALUD delivery, ONE lunch/dinner eaten (owner): healthy French toast 406/10/60/14, one-pot Cajun chicken pasta 508/39/52/16 (assumed kept; rosa chicken rice 596 not eaten), chicken corn soup 267/9/33/11. Other meal to be reported.",
+        "createdAt": "2026-12-11T22:49:50.214Z"
+      },
+      {
+        "id": "cmxjkwfpm0004ilgqpmwz2s6f",
+        "day": "2026-12-17T00:00:00.000Z",
+        "proteinG": 63,
+        "waterMl": null,
+        "fiberG": null,
+        "meals": null,
+        "kcal": 1170,
+        "carbsG": 99,
+        "fatG": 58,
+        "flags": null,
+        "notes": "SALUD delivery, ONE lunch/dinner eaten (owner): scrambled egg & turkey 371/24/17/23, beef teriyaki noodles 588/34/59/24 (assumed kept; spinach meatballs 593 not eaten), island cake 211/5/23/11. Other meal to be reported.",
+        "createdAt": "2026-12-11T22:49:50.218Z"
       }
     ]
   }
