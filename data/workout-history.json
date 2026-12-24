@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23T12:01:18.243Z",
+  "exportedAt": "2026-12-24T12:10:33.140Z",
   "totalWorkouts": 30,
   "totalBodyStats": 75,
   "totalExercises": 21,
@@ -23302,7 +23302,9 @@
           "Endocrine review 22 Nov 2026 (Dr Mohammad Alqarni, HMG): HbA1c 5.1, measured LDL 4.30, TG 1.27. Weight -13.6 kg (-10.2%) from 133.",
           "Endo plan 22 Nov 2026: Mounjaro stays 5 mg; endo may move to 7.5 mg if loss slows. New pen obtained. LDL not yet discussed. Vitamin D recheck labs still to be done.",
           "ECG 29 Nov 2026 (SHMG Takhassusi, machine read, unconfirmed): sinus 69, PR 230 (was 244), QRS 82, QTc 407. Machine flagged septal infarct age undetermined - not on prior ECGs.",
-          "Cardiology visit 29 Nov 2026 (SHMG Takhassusi): planned follow-up, medications renewed (flecainide, Nebilet). ECG flag, LDL/statin and ablation not yet reported by owner."
+          "Cardiology visit 29 Nov 2026 (SHMG Takhassusi): planned follow-up, medications renewed (flecainide, Nebilet). ECG flag, LDL/statin and ablation not yet reported by owner.",
+          "Ablation plan (owner, Dec 2026): pulsed field ablation (PFA) after weight loss to ~103 kg; success expected high at lower weight; then taper flecainide, later Nebilet gradually; blood thinner after.",
+          "Statin plan (owner, Dec 2026): cardiologist plans a statin some time after the PFA ablation, not right after; timing TBD (measured LDL 4.30 on 22 Nov)."
         ],
         "ongoingSymptoms": [
           {
@@ -23458,7 +23460,7 @@
           "daySymptoms": true
         },
         "createdAt": "2026-08-25T15:08:35.833Z",
-        "updatedAt": "2026-11-29T18:07:19.758Z"
+        "updatedAt": "2026-12-23T16:19:40.586Z"
       }
     ],
     "injection": [
