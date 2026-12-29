@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-28T13:57:31.412Z",
+  "exportedAt": "2026-12-29T13:20:58.919Z",
   "totalWorkouts": 30,
   "totalBodyStats": 76,
   "totalExercises": 21,
@@ -26368,6 +26368,20 @@
         "deepSleepMin": 55,
         "notes": null,
         "createdAt": "2026-12-28T05:50:14.555Z"
+      },
+      {
+        "id": "cmy89jdsn000046rp6eib1rbl",
+        "night": "2026-12-29T00:00:00.000Z",
+        "usageHours": 8.1,
+        "ahi": 1,
+        "leak": 2.5,
+        "avgPressure": null,
+        "p95Pressure": 11.5,
+        "maskComfort": null,
+        "sleepQuality": null,
+        "deepSleepMin": 104,
+        "notes": null,
+        "createdAt": "2026-12-29T05:25:59.829Z"
       }
     ],
     "labResult": [
